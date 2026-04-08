@@ -1,0 +1,7 @@
+I structured the landing page using reusable React components such as Navbar, Hero, FeaturesSection, TestimonialsSection, CTASection, and Footer.
+
+I used props to pass dynamic data into components like Hero (title, description, buttonText), FeatureCard (title, description), TestimonialCard (name, role, message), and CTASection (heading, text, buttonText).
+
+I created reusable components like FeatureCard and TestimonialCard to avoid repetition and make the code cleaner and scalable.
+
+The App.jsx file only stages and organizes all components together as required.
